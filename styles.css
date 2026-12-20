@@ -380,14 +380,13 @@ header {
     */
 }
 
-/* → Exercise 22: Uncomment to add hover effects
+/* → Exercise 22: Uncomment to add hover effects */
 .card:hover {
     transform: translateY(-5px);
     box-shadow: var(--shadow-lg);
 }
-*/
 
-/* → Exercise 18: Uncomment to style the skills section differently
+/* → Exercise 18: Uncomment to style the skills section differently */
 .skills-section {
     background-color: var(--light-gray);
 }
@@ -395,7 +394,7 @@ header {
 .skills-section .card {
     border-left: 4px solid var(--accent-color);
 }
-*/
+
 
 /* Contact section styling (for Exercise 11) */
 .contact-section {
@@ -609,22 +608,20 @@ These rules take effect when the screen is 768px or narrower.
     }
 }
 
-/* → Exercise 24: Try adding this smaller breakpoint
+/* → Exercise 24: Try adding this smaller breakpoint*/
 @media (max-width: 480px) {
     .hero h1 {
         font-size: 1.75rem;
     }
-    
+
     .container {
         padding: 0 1rem;
     }
-    
+
     .card {
         padding: 1rem;
     }
 }
-*/
-
 
 /*
 ================================================================================
