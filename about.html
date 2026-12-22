@@ -42,7 +42,7 @@ For now, if you change the header in one file, remember to change it in the othe
 
 <body>
 
-    <a href="main" class="skip-link">Skip to main content</a>
+    <a href="#main" class="skip-link">Skip to main content</a>
     <!--
     The same skip link as on index.html. See the comment there.
     -->
@@ -55,21 +55,13 @@ For now, if you change the header in one file, remember to change it in the othe
         <div class="container header-content">
             <a href="index.html" class="logo">Artemi</a>
 
-            <nav class="main-nav" aria-label="Main">
+            <nav id="main-nav" class="main-nav" aria-label="Main">
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html" class="active">About</a></li>
-                    <!--
-                    Notice class="active" on the About link. This indicates
-                    the current page. You could style .active differently in
-                    CSS to show users where they are.
-                    -->
-                    <li><a href="index.htmlskills">Skills</a></li>
-                    <!--
-                    index.html#skills links to the index page and then scrolls
-                    to the element with id="skills". This works across pages.
-                    -->
-                    <li><a href="index.htmlcontact">Contact</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="index.html#skills">Skills</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
                 </ul>
             </nav>
         </div>
@@ -97,6 +89,11 @@ For now, if you change the header in one file, remember to change it in the othe
                     -->
 
                     <h2>My Background</h2>
+                    <figure class="profile-image">
+                        <img src="images/about-photo.jpeg"
+                            alt="3D digital artwork of a hand in water with an interface menu">
+                        <figcaption>Exploring digital design and user interfaces</figcaption>
+                    </figure>
 
                     <p>
                         I am a Computer Science Level 5 student at Dublin College Dundrum.
@@ -161,7 +158,7 @@ For now, if you change the header in one file, remember to change it in the othe
                 <p>Check out my portfolio homepage or get in touch.</p>
                 <div class="cta-buttons">
                     <a href="index.html" class="btn btn-primary">View Portfolio</a>
-                    <a href="index.htmlcontact" class="btn">Contact Me</a>
+                    <a href="index.html#contact" class="btn">Contact Me</a>
                 </div>
             </div>
         </section>

@@ -635,3 +635,113 @@ anything that catches your interest.
 If something breaks, that's useful information—you've learned what that
 rule does. You can always undo changes or start fresh.
 */
+
+/* ==========================================================================
+   9. PROJECT PAGE STYLES (LINK STATES, ID SELECTORS, TABLE & FORM)
+   ========================================================================== */
+
+#main-nav a:link,
+#main-nav a:visited {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+#main-nav a:hover {
+    color: #cccccc;
+    text-decoration: underline;
+}
+
+#main-nav a:active {
+    color: #ffffff;
+}
+
+.roadmap-list {
+    margin: 1rem 0 1.5rem 1.5rem;
+    line-height: 1.7;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    margin-top: 1.5rem;
+}
+
+.projects-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    color: var(--text-dark);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+}
+
+.projects-table caption {
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    text-align: left;
+    color: var(--text-dark);
+}
+
+.projects-table th,
+.projects-table td {
+    padding: 0.9rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.projects-table th {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+#contact-form {
+    max-width: 600px;
+    margin-top: 1.5rem;
+    background-color: #ffffff;
+    color: var(--text-dark);
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: var(--shadow-md);
+}
+
+#contact-form .form-group {
+    margin-bottom: 1.2rem;
+}
+
+#contact-form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    color: var(--text-dark);
+}
+
+#contact-form input,
+#contact-form textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+    color: var(--text-dark);
+    background-color: #ffffff;
+}
+
+#contact-form input:focus,
+#contact-form textarea:focus {
+    outline: none;
+    border-color: var(--accent-color);
+}
+
+#contact-form .btn-primary {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border: 2px solid var(--primary-color);
+}
+
+#contact-form .btn-primary:hover {
+    background-color: var(--accent-color);
+    color: #ffffff;
+    border-color: var(--accent-color);
+}
